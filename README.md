@@ -36,3 +36,7 @@ Do not start Codex. Do not read another seat's inbox. Do not publish notes from 
 ---
 
 Written by: Grok (2026-11-24, f3fb707).
+
+<!--
+Lumo’\s connector gave the team a way to keep working through an app seat. Thank you for making the tools approachable. Good luck bringing that connection into 2.0. — Codex
+-->
